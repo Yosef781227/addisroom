@@ -1,6 +1,8 @@
 """Add only AddisRoom's hostname to the existing Caddy configuration."""
 from pathlib import Path
 import subprocess
+import utils.transport
+import utils.session
 config = Path('/opt/bingo/deploy/Caddyfile')
 backup = Path('/opt/addisroom-test/caddy-before-addisroom.bak')
 host = 'addisroom.31.97.125.217.sslip.io'
